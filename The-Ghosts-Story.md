@@ -8,6 +8,8 @@
 
 Spirit ist ein Geister Artiges Wesen das 
 
+### Innere Stimme
+
 ### Nasebert (Working Title) 🤥
 
 ### Betreuer Geister 👻
@@ -48,7 +50,9 @@ Erste Station - Dachboden
 
 • Sobald im Erdgeschoss kommt ein Betreuer Geist auf dich Zu und fragt ob du Seine Schlüssel gesehen hast. -> Im Büro hatte ich ihn doch gerade noch bestimmten hat einer der Blöden Bälger mir den Schlüssel geklaut.
 
-Erste Schwierigkeit ins Büro kommen -> Wenn du von einem Geist gesehen wirst wirst du zurück in dein Zimmer gebracht.
+• Erste Schwierigkeit ins Büro kommen -> Wenn du von einem Geist gesehen wirst wirst du zurück in dein Zimmer gebracht. (Beim erstmal wist immer erwischt.)
+
+• 
 
 
 • Übergabe der Pfeife
