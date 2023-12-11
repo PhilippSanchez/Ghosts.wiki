@@ -1,8 +1,12 @@
 # Assets: 
 
 Hintergründe -> Tilemaps
+
 Assets -> 2D Sprites aller Art
+
 Assets in asset Ordner mit gutem Namen und Unterordner-Struktur 
+
+Player -> Playersprite
 
 
 
