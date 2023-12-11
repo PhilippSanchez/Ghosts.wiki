@@ -45,8 +45,9 @@ Erste Station - Dachboden
 
 • Dachboden ist jedoch verschlossen. -> Stimme sagt evtl. findest du einen Schlüssel.
 
-• Sobald im Erdgeschoss kommt ein Betreuer Geist auf dich Zu und fragt ob du Seine Schlüssel gesehen hast.
+• Sobald im Erdgeschoss kommt ein Betreuer Geist auf dich Zu und fragt ob du Seine Schlüssel gesehen hast. -> Im Büro hatte ich ihn doch gerade noch bestimmten hat einer der Blöden Bälger mir den Schlüssel geklaut.
 
+Erste Schwierigkeit ins Büro kommen -> Wenn du von einem Geist gesehen wirst wirst du zurück in dein Zimmer gebracht.
 
 
 • Übergabe der Pfeife
