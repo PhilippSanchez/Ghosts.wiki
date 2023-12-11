@@ -32,6 +32,7 @@ Orte:
 • Betreuer -> Hinweise wenn Richtige Auswahl
 
 • Wir Treffen auf Nasebert 
+• Nasenbert erzählt dir von Betreuern und Konsequenz
 • Nasebert erzählt von seinem Anliegen erste Micro Entscheidungen
    -> Nett oder Bösartig
    -> Entscheiden ob Hilfe oder nicht (Nur wenn wir helfen geht das spiel voran Spieler weiß nichts davon) 
