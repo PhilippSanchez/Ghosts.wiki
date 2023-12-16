@@ -4,6 +4,13 @@
 
 - [ ] Schleich Mechanismus
 ### Assets
+**Needed*:*
+
+**in progress:** 
+- Bed - Elias 
+- Schrank1 - Elias 
+
+**Done **
 
 ### Story
 
