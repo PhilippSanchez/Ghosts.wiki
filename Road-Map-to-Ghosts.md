@@ -6,7 +6,7 @@
 ### Assets
 _**Needed:**_
 
-_**in progress:** _
+_**in progress:**_
 - Bed - Elias 
 - Schrank1 - Elias 
 
