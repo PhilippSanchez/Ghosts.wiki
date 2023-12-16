@@ -8,6 +8,8 @@ Assets in asset Ordner mit gutem Namen und Unterordner-Struktur
 
 Player -> Playersprite
 
+Dioalogue Boxes -> Dialogue Nodes Erweiterung https://www.youtube.com/watch?v=11xCuettrvU&ab_channel=Nagi
+
 
 
 
