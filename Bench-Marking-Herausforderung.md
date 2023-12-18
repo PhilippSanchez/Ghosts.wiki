@@ -13,3 +13,9 @@ etc.
 Mehr Konsequenzen
 
 Game Over Session ist vorbei!
+
+
+Unsicherheiten eingebaut wie Thematisiert 
+wie klar Aufbau 
+wie viel spiel steck in entwurf
+und wie sieht prototype aus?
