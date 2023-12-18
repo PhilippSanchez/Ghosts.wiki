@@ -1,6 +1,15 @@
 Disco Elysium 
 Goose
 
+Idee: 
+
+Falsche Sachen im Inventar.
+
+• Stunden Score
+• Münzen / Leben / Zeit
+• Sachen weg nehmen
+• Strike Counter 
+
 
 Mechanics: 
 
