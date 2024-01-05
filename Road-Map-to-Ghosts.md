@@ -23,3 +23,11 @@ _**Done:**_
 - [ ] Dialoge Zwischen den Charaktern
 - [ ] NPC Dialoge
 - [ ] Interaction mit Spielwelt Dialoge
+
+
+### Sound Liste:
+- [ ] Neuer Gegenstand Erhalten
+- [ ] Gegenstand ablegen
+- [ ] Tür öffnen und schliessen
+- [ ] 
+- [ ] 
