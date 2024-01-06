@@ -1,5 +1,9 @@
 # Road Map to Ghosts
 
+### To Dos
+
+- [ ] Dialoge Felder
+
 ### Game Mechanics
 
 - [ ] Schleich Mechanismus
