@@ -29,5 +29,17 @@ _**Done:**_
 - [ ] Neuer Gegenstand Erhalten
 - [ ] Gegenstand ablegen
 - [ ] Tür öffnen und schliessen
+- [ ] Rewind Sound wenn zurück gesetzt
+- [ ] Tür rammen
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
 - [ ] 
 - [ ] 
