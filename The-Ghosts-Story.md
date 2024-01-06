@@ -166,6 +166,7 @@ UI:
 
 
 • **Ghost**: "Hey, warum weinst du? Kann ich dir irgendwie helfen?"
+
 • **Nasius**: "Ich... ich bin verloren. Ich kann meinen Weg nicht finden. Es ist so dunkel."
 
 UI:
