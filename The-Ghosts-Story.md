@@ -156,7 +156,7 @@ UI:
 ***
 
 
-#Dialog Tür Offen + Nasius
+# Dialog Tür Offen + Nasius
 
 • **Ghost**: "Ein Wimmern... jemand braucht Hilfe. Sollte ich die Tür öffnen und nachsehen?"
 
